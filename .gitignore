@@ -1,0 +1,35 @@
+# Fichiers compilés
+*.o
+*.exe
+*.out
+phylo_tree
+phylo_tree.exe
+
+# Fichiers de débogage
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Fichiers temporaires
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fichiers de sortie générés
+sortie.txt
+
+# Fichiers IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Fichiers Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Fichiers de rapport (optionnel - décommentez si vous ne voulez pas les versionner)
+# *.docx
+# *.pdf
