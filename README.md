@@ -147,7 +147,7 @@ Le projet utilise une structure d'arbre binaire avec :
 ## 📚 Contexte Académique
 
 Projet réalisé dans le cadre du cours **Algorithmes Avancés** - L2 SDN, Semestre 2  
-École Catholique de Lyon (CATHO)
+École Catholique de Lille (CATHO)
 
 ## 📄 Licence
 
